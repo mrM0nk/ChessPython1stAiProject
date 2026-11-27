@@ -1,0 +1,7 @@
+# Зависимости для разработки, тестов и сборки.
+# Основные зависимости: requirements.txt
+
+-r requirements.txt
+
+pytest>=7
+pyinstaller>=6
